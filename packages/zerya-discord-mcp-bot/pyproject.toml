@@ -35,7 +35,7 @@ Changelog = "https://github.com/Zerya-Dev/discord-mcp/blob/main/CHANGELOG.md"
 start-app = "zerya_discord_mcp_bot.main:main"
 
 [build-system]
-requires = ["uv_build>=0.11.26, <0.12"]
+requires = ["uv_build>=0.13.15, <0.14"]
 build-backend = "uv_build"
 
 [tool.uv.build-backend]
